@@ -4,9 +4,12 @@ Monochrome Red is a Kanto hack by lapdog built around a curated 208-species Pok�
 
 ## Playing on an emulator or flash cartridge
 
-The planned release is a single `Monochrome-Red.bps` patch for a clean English Pokémon Red Version (USA, Europe) ROM. The base ROM SHA-1 is `ea9bcae617fdf159b045185467ae58b2e4a48b9a`. Once released, open Floating IPS, choose **Apply Patch**, select the BPS and your original Red ROM, then save and open the resulting game. Players do not need RGBDS.
+[Download Monochrome-Red.bps](https://raw.githubusercontent.com/RappuDoggu/Monochrome-Red/master/patches/Monochrome-Red.bps) and apply it once to a clean English Pokémon Red Version (USA, Europe) ROM. In Floating IPS, select **Apply Patch**, choose the BPS, choose your original Red ROM, and save the resulting game under a new filename. Open that file in your emulator. Players do not need RGBDS.
 
-**Release status:** The Monochrome Red BPS has not been published. The IPS files inherited in `patches/` are older Red++ releases.
+- Base ROM SHA-1: `ea9bcae617fdf159b045185467ae58b2e4a48b9a`
+- Patched ROM SHA-1: `c830aedd250fd4708a11e22386dbf0c523419682`
+
+The other patches in this directory are upstream Red++ variants. Monochrome Red already includes its base changes.
 
 ## Packaging the current checkpoint
 
