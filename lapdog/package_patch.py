@@ -17,8 +17,8 @@ def main():
     args = parser.parse_args()
     if sha1(args.red) != "ea9bcae617fdf159b045185467ae58b2e4a48b9a":
         parser.error("Expected a clean English Pokemon Red ROM (USA, Europe)")
-    if sha1(args.monochrome) != "6c2ec1709bbf01a4690be16af5f0b5fca84f343c":
-        parser.error("Expected the Monochrome Absorb checkpoint")
+    if sha1(args.monochrome) != "3b7d2d04999e1e6acc9bd4c79b85c64d195dfaf3":
+        parser.error("Expected the Monochrome evolution page checkpoint")
     if args.output.suffix.lower() != ".bps" or args.output.exists():
         parser.error("Choose a new .bps output filename")
     with tempfile.TemporaryDirectory() as temp:

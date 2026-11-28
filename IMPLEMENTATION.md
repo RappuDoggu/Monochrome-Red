@@ -48,7 +48,7 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 
 ## 4. Pokédex, party and travel
 
-- [ ] Add a Pokédex evolution page showing every branch and its exact trigger. Include item, level, move or location where relevant.
+- [x] Add evolution details for all 208 entries. Select opens the page, A advances through branches, and B exits. The rendered text for all 225 pages was checked in an instrumented emulator.
 - [ ] Show individual DVs on the party status screen and allow scrolling directly between party members.
 - [ ] Implement direct overworld Cut with the intended badge and party checks. Review other field moves individually for menu-free interaction.
 - [ ] Verify the inherited BW/2 Repel system in the recovered ROM. It should offer to use another Repel when one expires. Handle a declined prompt, the last item and multiple Repel strengths.
