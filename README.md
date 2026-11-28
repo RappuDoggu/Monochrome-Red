@@ -1,3 +1,27 @@
+# Pokémon Monochrome Red
+
+Monochrome Red is a Kanto hack by lapdog built around a curated 208-species Pokédex for monotype runs.
+
+## Playing on an emulator or flash cartridge
+
+The planned release is a single `Monochrome-Red.bps` patch for a clean English Pokémon Red Version (USA, Europe) ROM. The base ROM SHA-1 is `ea9bcae617fdf159b045185467ae58b2e4a48b9a`. Once released, open Floating IPS, choose **Apply Patch**, select the BPS and your original Red ROM, then save and open the resulting game. Players do not need RGBDS.
+
+**Release status:** The Monochrome Red BPS has not been published. The IPS files inherited in `patches/` are older Red++ releases.
+
+## Packaging the current checkpoint
+
+With [Floating IPS](https://github.com/Sir-Walrus/Flips) on PATH and Python 3 installed, run:
+
+```sh
+python lapdog/package_patch.py pokered.gb Lapdog-Ground.gbc Monochrome-Red.bps
+```
+
+The packager checks both inputs, applies the new patch to a fresh copy of Red in a temporary directory, and compares the result byte for byte against the recovered build. Publish the resulting BPS. The target checkpoint is maintained separately while its changes are recovered into assembly source.
+
+## Upstream project
+
+The documentation below describes the archived Red++ v3 base and its original build options.
+
 # Pokémon Red++ v3
 
 This is based on the [**Pokémon Red Disassembly**][pokered]
