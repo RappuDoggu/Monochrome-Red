@@ -38,7 +38,8 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 ## 3. Types, moves and battle engine
 
 - [x] The recovered dex includes Fairy, Dark and Steel species.
-- [ ] Verify the actual damage routine uses physical Dark, special Ghost and special Dragon. Check Ground and Fighting against Rhyperior’s physical Defense.
+- [x] Keep the inherited per-move physical/special split.
+- [ ] Test the split in battle, including physical and special moves of the same type against Rhyperior.
 - [ ] Audit the intended type chart against battle damage, immunities, dual-type multiplication and same-type attack bonus.
 - [ ] Select new moves and wire their effects, power, accuracy, PP, text, animations, AI use and distribution. Review existing custom moves before spending new slots.
 
