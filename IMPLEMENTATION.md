@@ -47,12 +47,13 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 - [ ] Add a Pokédex evolution page showing every branch and its exact trigger. Include item, level, move or location where relevant.
 - [ ] Show individual DVs on the party status screen and allow scrolling directly between party members.
 - [ ] Implement direct overworld Cut with the intended badge and party checks. Review other field moves individually for menu-free interaction.
-- [ ] Offer to use another Repel when one expires. Handle a declined prompt, the last item and multiple Repel strengths.
+- [ ] Verify the inherited BW/2 Repel system in the recovered ROM. It should offer to use another Repel when one expires. Handle a declined prompt, the last item and multiple Repel strengths.
 
 ## 5. Kanto maps, art and writing
 
 - [x] Replace the opening splash with the selected artwork and “a romhack by lapdog” credit. Preserve upstream attribution in the repository.
 - [ ] Review the title screen for Monochrome Red branding, then update species, trainer and map palettes with Red++ as the visual reference.
+- [ ] Plan small optional areas branching from Viridian City or Pewter City. Audit the pre-Brock type gaps first, choose habitats for the missing encounters, then build outward from that first badge. Keep both locations open until the route draft.
 - [ ] Draft the badge route on a map before changing layouts. Mark encounter habitats, HM gates, shortcuts, return trips and optional areas through Cerulean. Build optional areas after the core progression works.
 - [ ] Add NPC dialogue and optional themed trainer battles. Candidate themes include history, literature and Armored Core. Select teams, placement and dialogue for each.
 - [ ] Decide how to present the Marowak/Kangaskhan and Erika/Violet ideas as in-world rumors or reinterpretations. A new evolution would require a separate roster decision.
