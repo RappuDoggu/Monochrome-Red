@@ -27,8 +27,8 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 
 ## 2. Starters, gyms and difficulty
 
-- [ ] Choose the starting flow. Options discussed were a bedroom toggle that changes Oak’s starter offer, or Oak’s usual starter followed by an early catch. For the selector, decide whether every species or one suitable starter per type is eligible.
-- [ ] Implement the chosen flow, including rival selection, early Poké Balls and a second eligible catch before Brock. Verify that a new save can start a run of any supported type.
+- [x] Starter design selected. The bedroom PC offers the standard Bulbasaur, Charmander and Squirtle trio or a monotype mode. In monotype mode the player selects a type and Oak offers three randomly drawn candidates of that type.
+- [ ] Implement both PC modes and Oak’s lab choices. Define the eligible pool, distinct-family rule and handling for a type with fewer than three eligible starters. Test the rival, save/reload, early Poké Balls and a second eligible catch before Brock.
 - [ ] Gate the badges in order: Brock, Misty, Surge, Erika, Koga, Sabrina, Blaine, Giovanni. Keep optional exploration accessible where it cannot bypass a badge.
 - [ ] Implement gym party caps. Brock 2, Misty 3, Erika 4, Koga 5, Sabrina onward 6. Decide Surge’s cap and whether wild battles and ordinary trainers use different limits.
 - [ ] Set each leader’s roster and level ceiling. Confirm whether leader team sizes mirror the player caps. Allow a larger collection by Cerulean so the player can choose which three face Misty.
