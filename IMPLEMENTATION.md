@@ -29,7 +29,7 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 
 - [x] Starter design approved. Use Oak’s original trio by default or reserve one designated starter by type on the bedroom PC before visiting Oak. A classic player may still box the starter after the first catch. All species remain eligible for ordinary acquisition.
 - [x] Publish the starter selector and Oak reservation. An instrumented emulator check covers the selector dispatch, bank restoration, preview species and acceptance identity for all 19 settings.
-- [ ] Play a new game through the PC interface, save/reload, Oak pickup and rival battle.
+- [x] Exercise the bedroom selector and cancel/reselection, battery save and reload, Gastly pickup and first rival battle, plus classic Squirtle pickup and battle.
 - [x] Approved starter roster: Bug Caterpie, Dark Houndour, Dragon Dratini, Electric Pikachu, Fairy Clefairy, Fighting Machop, Fire Charmander, Flying Pidgey, Ghost Gastly, Grass Bulbasaur, Ground Cubone, Ice Sandshrew, Normal Eevee, Poison Nidoran♂, Psychic Drowzee, Rock Geodude, Steel Magnemite, Water Squirtle.
 - [x] Restore Squirtle to pure Water in the released patch.
 - [ ] Gate the badges in order: Brock, Misty, Surge, Erika, Koga, Sabrina, Blaine, Giovanni. Keep optional exploration accessible where it cannot bypass a badge.
@@ -42,16 +42,16 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 
 - [x] The recovered dex includes Fairy, Dark and Steel species.
 - [x] Keep the inherited per-move physical/special split.
-- [ ] Test the split in battle, including physical and special moves of the same type against Rhyperior.
+- [x] Exercise battle stat selection for paired Ground, Dark, Ghost and Dragon moves. Ground and Fighting both quadruple damage against Rock/Steel Rhyperior.
 - [ ] Audit the intended type chart against battle damage, immunities, dual-type multiplication and same-type attack bonus.
 - [ ] Select new moves and wire their effects, power, accuracy, PP, text, animations, AI use and distribution. Review existing custom moves before spending new slots.
 
 ## 4. Pokédex, party and travel
 
 - [x] Add evolution details for all 208 entries. Select opens the page, A advances through branches, and B exits. The rendered text for all 225 pages was checked in an instrumented emulator.
-- [ ] Show individual DVs on the party status screen and allow scrolling directly between party members.
-- [ ] Implement direct overworld Cut with the intended badge and party checks. Review other field moves individually for menu-free interaction.
-- [ ] Verify the inherited BW/2 Repel system in the recovered ROM. It should offer to use another Repel when one expires. Handle a declined prompt, the last item and multiple Repel strengths.
+- [x] Show all four stored DVs and derived HP DV. Up/Down changes members on the first party stats page.
+- [x] Direct Cut checks facing tile, party move and Cascade Badge.
+- [x] Verify normal, Super and Max Repel priority, decline, last item and an empty bag. Repair Super and Max item dispatch.
 
 ## 5. Kanto maps, art and writing
 
@@ -73,3 +73,5 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 - [ ] **Abilities:** choose whether to add a small set of passive effects. Define activation timing, battle messages and which species receive them.
 - [ ] **Three reserve slots:** decide whether to allow field swaps. If adopted, define healing, experience, PC overflow, save storage and when a gym roster locks.
 - [ ] **Speedup with normal audio:** prototype ROM-controlled fast play and test audio timing. Assess emulator-controlled fast-forward separately, since the emulator owns its playback speed.
+
+[Pre-Brock encounter audit](docs/before-brock.md) · [Optional area drafts](docs/optional-areas.md)
