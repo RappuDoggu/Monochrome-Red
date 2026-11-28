@@ -28,9 +28,10 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 ## 2. Starters, gyms and difficulty
 
 - [x] Starter design approved. Use Oak’s original trio by default or reserve one designated starter by type on the bedroom PC before visiting Oak. A classic player may still box the starter after the first catch. All species remain eligible for ordinary acquisition.
-- [ ] Verify and publish the bedroom PC reservation and Oak pickup. Test canceling, changing the selection, save/reload, rival movement and the first battle, including Gastly.
+- [x] Publish the starter selector and Oak reservation. An instrumented emulator check covers the selector dispatch, bank restoration, preview species and acceptance identity for all 19 settings.
+- [ ] Play a new game through the PC interface, save/reload, Oak pickup and rival battle.
 - [x] Approved starter roster: Bug Caterpie, Dark Houndour, Dragon Dratini, Electric Pikachu, Fairy Clefairy, Fighting Machop, Fire Charmander, Flying Pidgey, Ghost Gastly, Grass Bulbasaur, Ground Cubone, Ice Sandshrew, Normal Eevee, Poison Nidoran♂, Psychic Drowzee, Rock Geodude, Steel Magnemite, Water Squirtle.
-- [ ] Publish Squirtle’s pure Water correction with the starter update.
+- [x] Restore Squirtle to pure Water in the released patch.
 - [ ] Gate the badges in order: Brock, Misty, Surge, Erika, Koga, Sabrina, Blaine, Giovanni. Keep optional exploration accessible where it cannot bypass a badge.
 - [ ] Implement gym party caps. Brock 2, Misty 3, Erika 4, Koga 5, Sabrina onward 6. Decide Surge’s cap and whether wild battles and ordinary trainers use different limits.
 - [ ] Set each leader’s roster and level ceiling. Confirm whether leader team sizes mirror the player caps. Allow a larger collection by Cerulean so the player can choose which three face Misty.

@@ -9,9 +9,13 @@ Monochrome Red is a Kanto hack by lapdog built around a curated 208-species Pok�
 [Download Monochrome-Red.bps](https://raw.githubusercontent.com/RappuDoggu/Monochrome-Red/master/patches/Monochrome-Red.bps) and apply it once to a clean English Pokémon Red Version (USA, Europe) ROM. In Floating IPS, select **Apply Patch**, choose the BPS, choose your original Red ROM, and save the resulting game under a new filename. Open that file in your emulator. Players do not need RGBDS.
 
 - Base ROM SHA-1: `ea9bcae617fdf159b045185467ae58b2e4a48b9a`
-- Patched ROM SHA-1: `f906fdc54179e26b3fae6dd789c8e0ddf68f834e`
+- Patched ROM SHA-1: `111dbe7c22d02a45248899651333dcb9a469ac71`
 
 The other patches in this directory are upstream Red++ variants. Monochrome Red already includes its base changes.
+
+## Choosing a starter
+
+Before visiting Oak, use the PC upstairs at home. Select a type and its listed Pokémon, then collect the reserved ball in the lab. You can change the reservation at the PC until pickup. Selecting Standard Trio or skipping the PC gives the usual choice. Squirtle is pure Water.
 
 ## Packaging the current checkpoint
 
@@ -19,7 +23,8 @@ With [Floating IPS](https://github.com/Sir-Walrus/Flips) on PATH and Python 3 in
 
 ```sh
 python lapdog/ice_encounters.py Lapdog-Ground.gbc Monochrome-Ice.gbc
-python lapdog/package_patch.py pokered.gb Monochrome-Ice.gbc Monochrome-Red.bps
+python lapdog/starter_pc.py Monochrome-Ice.gbc Monochrome-PC.gbc
+python lapdog/package_patch.py pokered.gb Monochrome-PC.gbc Monochrome-Red.bps
 ```
 
 The packager checks both inputs, applies the new patch to a fresh copy of Red in a temporary directory, and compares the result byte for byte against the recovered build. Publish the resulting BPS. The target checkpoint is maintained separately while its changes are recovered into assembly source.
