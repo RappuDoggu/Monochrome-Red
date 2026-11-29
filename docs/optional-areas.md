@@ -1,20 +1,23 @@
-# Optional areas before Brock
+# Opening route design review
 
-Design draft. The encounters below are proposals.
+These proposals are under review before map creation. All in-game text and dialogue require lapdog’s approval.
 
-## Viridian pump house
+| Location | Design direction | Decisions and checks |
+|---|---|---|
+| Viridian, western approach toward Route 23 | A fisherman gives the Old Rod and hints at both pond catches. Poliwag is common. | Candidate rare catch is Shellder (pure Water here, evolves into Water/Ice Cloyster). If Ice at capture is essential, reconsider the species. Try 15% of successful bites and verify other ponds retain their tables. |
+| Route 2 and Diglett’s Tunnel | Open the house and survey room. Move the Cut tree south to a gap in a row of boulders. | Check the Flash aide stays gated and the tunnel cannot bypass badge progression. Try Alolan Geodude, Diglett, Cubone and rare Magnemite. Consider a second trader offering Drowzee for a locally caught Magnemite. |
+| Viridian Forest | Expand the central forest around a listening blind visible from the main trail. | Candidates include Jigglypuff, Abra, Gastly and a repeatable armored Misdreavus encounter. Check whether early Abra should also unlock the Route 2 Sneasel trade. |
+| Pewter | Explore a kiln and service yard or a pest-control operation. | Vulpix, Machop and Grimer fit the kiln draft. The museum trade record gives slot 179 (Grubbin) for Pikachu in this patch. Togepi is absent from the current roster. Plan a second Fairy such as Clefairy alongside Jigglypuff. |
 
-Use the existing pond as the entrance landmark. A Channeler repairing a bell rope points out the overflow stairs. Poliwag occupy the intake pool and Slowpoke doze on a dry sill; both can be caught from land. Gastly appears in the ordinary tunnel table. The rear chamber holds a silent trainer in a battered helmet. Winning his battle releases a Misdreavus hiding in the empty armor. It waits for a separate wild encounter and returns on re-entry after a knockout or escape. No HM, clock condition or single-use gift. The Ghost PC starter gets a second family, while a classic starter can catch both species.
+## Brock playtest
 
-Draft clue: “The bell rang twice last night. I’ve got its rope in my bag.” Place the NPC outside Viridian on the path past the pump house. A second landmark, the bell above the tunnel, makes the clue actionable. A named Dark Souls boss or a consumable soul would draw more attention than the actual catch. Keep the armor and the quiet challenge.
+Keep all gym leader teams as shipped for the first difficulty assessment. Test Bug with Caterpie and Weedle or Rock with two of Tyrunt, Amaura and Geodude. Record party, level, moves, and the opposing Pokémon that decided the battle. The ROM learnsets include Caterpie’s Absorb at 6 and Charmander’s Metal Claw at 13. Keep Metal Claw available by the future Brock level cap.
 
-## Pewter museum work yard
+Verify two independent families each for Water, Psychic, Fairy, Ghost, Ground, Steel, Fighting and Fire, including after boxing the starter. Test route gates, fishing from shore, repeat encounters, and trade accessibility on a fresh save.
 
-The museum's freight entrance leads to a winch, a stone-cutting shed and an excavation face. Workers train Machop and mention Cubone near the spoil heaps. A Magnemite repeatedly trips the winch. All three are repeatable catches. Add a walk-back gate after the first circuit. For a return visit, the curator has mixed up the labels for the two fossil silhouettes. A Ghost impersonates the third silhouette. This is new fiction using the real visual link between fossil, Ghost and special MissingNo. sprites. The yard should remain small enough to cross in one visit before Brock.
+## Faithful edition proposal
 
-## Viridian listening blind
-
-A blind off the forest path has two benches and an abandoned field notebook. Call-and-response cries lead to Jigglypuff and Drowzee; a sheltered rise has Clefairy. Provide a visual cue for silent play. The researcher heard a second singer who always came in a beat late. Let the player follow that observation with three map interactions. No rhythm minigame and no night-only catch. Together with Slowpoke this would provide two Psychic families and two Fairy families. Fire would still need one more wild family, for example Vulpix in a sunny patch on an existing route.
+Plan a second patch restoring official types to custom-retyped species. Review explicitly depicted regional forms individually. Share maps and leader teams, then audit all 18 types separately for each edition. A Bug-only Caterpie would leave Grass with Sunkern in the current walking tables. Consider Oddish at the forest boardwalk.
 
 ## Community references
 

@@ -12,6 +12,7 @@ Checked items are present in the published patch. Unchecked items include implem
 - [ ] For each badge, verify the player can reach enough families to fill the active cap. At six slots, show a team with six different secondary types. Pure types are legal alternatives. Record fully evolved coverage separately.
 - [ ] Verify actual gates, encounter rates, stone supplies, move evolutions, time requirements and level ceilings in the game. Count gifts, fossils, trades, fishing and field moves where they provide a reliable path.
 - [ ] Close remaining gaps with existing Kanto families, regional forms or encounter changes. Choose additional evolutions and Alolan variants individually within the 208 slots. Phanpy and Donphan are absent from this roster.
+- [ ] Resolve a base-stat anomaly before balancing Brock. The shipped ROM gives Sunflora, Sunkern, Corsola, Amaura, Aurorus, Tyrunt, Tyrantrum and Cursola 45 in every base stat. Confirm intended values for their custom forms. Rock playtest results for Amaura and Tyrunt depend on this decision.
 - [ ] Review stats, sprites, palettes, learnsets, TMs and tutors for changed forms. Give retyped species useful attacks during the part of the game when players can catch them.
 
 | Ice family | First planned location on this route | Ice partner |
@@ -34,7 +35,7 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 - [x] Restore Squirtle to pure Water in the released patch.
 - [ ] Gate the badges in order: Brock, Misty, Surge, Erika, Koga, Sabrina, Blaine, Giovanni. Keep optional exploration accessible where it cannot bypass a badge.
 - [ ] Implement gym party caps. Brock 2, Misty 3, Erika 4, Koga 5, Sabrina onward 6. Decide Surge’s cap and whether wild battles and ordinary trainers use different limits.
-- [ ] Set each leader’s roster and level ceiling. Confirm whether leader team sizes mirror the player caps. Allow a larger collection by Cerulean so the player can choose which three face Misty.
+- [ ] Playtest existing leader teams before considering roster changes. Set each level ceiling. Confirm whether leader team sizes mirror the player caps. Allow a larger collection by Cerulean so the player can choose which three face Misty.
 - [ ] Enforce level caps for battle experience and Rare Candies. Decide how an already-overlevel Pokémon is handled. Keep cap information visible before a gym battle.
 - [ ] Play through leaders with several teams, including an unfavorable monotype matchup. Check for multiple practical wins with moves and items available at that badge.
 
@@ -74,4 +75,4 @@ The five new encounter slots were read back from the ROM. Badge timing still nee
 - [ ] **Three reserve slots:** decide whether to allow field swaps. If adopted, define healing, experience, PC overflow, save storage and when a gym roster locks.
 - [ ] **Speedup with normal audio:** prototype ROM-controlled fast play and test audio timing. Assess emulator-controlled fast-forward separately, since the emulator owns its playback speed.
 
-[Pre-Brock encounter audit](docs/before-brock.md) · [Optional area drafts](docs/optional-areas.md)
+[Current Pokédex](docs/pokedex.md) · [Pre-Brock encounter audit](docs/before-brock.md) · [Optional area drafts](docs/optional-areas.md)
