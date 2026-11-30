@@ -1,0 +1,20 @@
+name: Publish pre-Brock stat playtest
+on:
+  push:
+    branches: [master]
+    paths: ['docs/releases/pre-brock-stats-1.md']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and publish the playtest patch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          echo 'e817bc1c77a09e244e7b4cd705b1db22ef0abba90b714a79418c5b214b787e16  patches/Monochrome-Red.bps' | sha256sum --check
+          gh release create pre-brock-stats-1 patches/Monochrome-Red.bps --target "$GITHUB_SHA" --prerelease --title 'Monochrome Red — Pre-Brock Stat Playtest 1' --notes-file docs/releases/pre-brock-stats-1.md

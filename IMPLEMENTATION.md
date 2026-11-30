@@ -12,7 +12,7 @@ Checked items are present in the published patch. Unchecked items include implem
 - [ ] For each badge, verify the player can reach enough families to fill the active cap. At six slots, show a team with six different secondary types. Pure types are legal alternatives. Record fully evolved coverage separately.
 - [ ] Verify actual gates, encounter rates, stone supplies, move evolutions, time requirements and level ceilings in the game. Count gifts, fossils, trades, fishing and field moves where they provide a reliable path.
 - [ ] Close remaining gaps with existing Kanto families, regional forms or encounter changes. Choose additional evolutions and Alolan variants individually within the 208 slots. Phanpy and Donphan are absent from this roster.
-- [ ] Resolve a base-stat anomaly before balancing Brock. The shipped ROM gives Sunflora, Sunkern, Corsola, Amaura, Aurorus, Tyrunt, Tyrantrum and Cursola 45 in every base stat. Confirm intended values for their custom forms. Rock playtest results for Amaura and Tyrunt depend on this decision.
+- [x] Replace the eight all-45 placeholder spreads and give Shellder Water/Ice in the pre-Brock stat playtest.
 - [ ] Review stats, sprites, palettes, learnsets, TMs and tutors for changed forms. Give retyped species useful attacks during the part of the game when players can catch them.
 
 | Ice family | First planned location on this route | Ice partner |

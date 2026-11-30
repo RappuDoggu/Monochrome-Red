@@ -1,6 +1,6 @@
 # Monochrome Red Pokédex
 
-Species names, types, and base stats read from the 208 species records and name table of the [playable patch](../patches/Monochrome-Red.bps). Patched ROM SHA-1 `67a6d5948ffa6030e3e2363fc24374f2fb237731`. Numbers are local Pokédex slots. Use Select on a species’ in-game Pokédex entry for its evolution method.
+Species names, types, and base stats read from the 208 species records and name table of the [playable patch](../patches/Monochrome-Red.bps). Patched ROM SHA-1 `64b278c4df082d0c4e2e7b269c7a071c64e2b84b`. Numbers are local Pokédex slots. Use Select on a species’ in-game Pokédex entry for its evolution method.
 
 | No. | Species | Type | HP | Attack | Defense | Speed | Special |
 |---:|---|---|---:|---:|---:|---:|---:|
@@ -93,7 +93,7 @@ Species names, types, and base stats read from the 208 species records and name 
 | 87 | Dewgong | Water / Ice | 90 | 70 | 80 | 70 | 95 |
 | 88 | Grimer | Poison | 80 | 80 | 50 | 25 | 40 |
 | 89 | Muk | Poison | 105 | 105 | 75 | 50 | 65 |
-| 90 | Shellder | Water | 30 | 65 | 100 | 40 | 45 |
+| 90 | Shellder | Water / Ice | 30 | 65 | 100 | 40 | 45 |
 | 91 | Cloyster | Water / Ice | 50 | 95 | 180 | 70 | 85 |
 | 92 | Gastly | Ghost / Poison | 30 | 35 | 30 | 80 | 100 |
 | 93 | Haunter | Ghost / Poison | 45 | 50 | 45 | 95 | 115 |
@@ -196,19 +196,19 @@ Species names, types, and base stats read from the 208 species records and name 
 | 190 | Slugma | Fire | 40 | 40 | 40 | 20 | 70 |
 | 191 | Magcargo | Fire / Rock | 60 | 50 | 120 | 30 | 90 |
 | 192 | Numel | Fire / Ground | 60 | 60 | 40 | 35 | 65 |
-| 193 | Sunflora | Grass / Fire | 45 | 45 | 45 | 45 | 45 |
+| 193 | Sunflora | Grass / Fire | 75 | 45 | 55 | 30 | 125 |
 | 194 | Camerupt | Fire / Ground | 120 | 100 | 90 | 30 | 105 |
 | 195 | Hitmontop | Fighting / Psychic | 50 | 95 | 95 | 70 | 110 |
-| 196 | Sunkern | Grass | 45 | 45 | 45 | 45 | 45 |
+| 196 | Sunkern | Grass | 30 | 30 | 30 | 30 | 30 |
 | 197 | Deoxys-Atk | Psychic | 30 | 180 | 30 | 180 | 150 |
 | 198 | Rayquaza | Dragon | 90 | 121 | 99 | 138 | 122 |
-| 199 | Corsola | Rock / Water | 45 | 45 | 45 | 45 | 45 |
-| 200 | Amaura | Ice / Rock | 45 | 45 | 45 | 45 | 45 |
-| 201 | Aurorus | Ice / Rock | 45 | 45 | 45 | 45 | 45 |
+| 199 | Corsola | Rock / Water | 65 | 55 | 95 | 35 | 80 |
+| 200 | Amaura | Ice / Rock | 77 | 59 | 50 | 46 | 65 |
+| 201 | Aurorus | Ice / Rock | 123 | 77 | 72 | 58 | 121 |
 | 202 | Vikavolt | Bug / Electric | 77 | 50 | 90 | 63 | 145 |
-| 203 | Tyrunt | Rock / Dragon | 45 | 45 | 45 | 45 | 45 |
-| 204 | Tyrantrum | Rock / Dragon | 45 | 45 | 45 | 45 | 45 |
-| 205 | Cursola | Rock / Ghost | 45 | 45 | 45 | 45 | 45 |
+| 203 | Tyrunt | Rock / Dragon | 58 | 89 | 77 | 48 | 45 |
+| 204 | Tyrantrum | Rock / Dragon | 82 | 121 | 119 | 71 | 64 |
+| 205 | Cursola | Rock / Ghost | 60 | 95 | 50 | 30 | 138 |
 | 206 | Remoraid | Water | 35 | 65 | 35 | 65 | 65 |
 | 207 | Octillery | Water / Fire | 120 | 80 | 100 | 20 | 110 |
 | 208 | Ho-oh | Fire / Flying | 106 | 130 | 90 | 90 | 154 |
